@@ -1,6 +1,111 @@
 {
-  "updated": "2026-12-17T14:41:18.436733",
-  "date": "2026-12-17",
+  "updated": "2026-12-18T14:28:00.082219",
+  "date": "2026-12-18",
   "market_status": "已收盘",
-  "picks": []
+  "picks": [
+    {
+      "code": "300518",
+      "name": "新迅达",
+      "price": 18.79,
+      "changePct": 19.99,
+      "amount": 5.1,
+      "turnover": 0,
+      "mcap": 37.5,
+      "score": 74.1,
+      "sector": "",
+      "signal": "强势突破+盘中冲高",
+      "rank": 1
+    },
+    {
+      "code": "300730",
+      "name": "科创信息",
+      "price": 10.54,
+      "changePct": 13.21,
+      "amount": 3.0,
+      "turnover": 0,
+      "mcap": 25.4,
+      "score": 59.9,
+      "sector": "",
+      "signal": "强势突破+盘中冲高",
+      "rank": 2
+    },
+    {
+      "code": "002642",
+      "name": "荣联科技",
+      "price": 11.09,
+      "changePct": 10.02,
+      "amount": 27.4,
+      "turnover": 0,
+      "mcap": 73.4,
+      "score": 56.4,
+      "sector": "",
+      "signal": "强势突破+盘中冲高",
+      "rank": 3
+    },
+    {
+      "code": "600396",
+      "name": "华电辽能",
+      "price": 9.81,
+      "changePct": 9.98,
+      "amount": 22.1,
+      "turnover": 0,
+      "mcap": 144.5,
+      "score": 56.0,
+      "sector": "",
+      "signal": "强势突破+盘中冲高",
+      "rank": 4
+    },
+    {
+      "code": "002119",
+      "name": "康强电子",
+      "price": 21.92,
+      "changePct": 9.98,
+      "amount": 17.5,
+      "turnover": 0,
+      "mcap": 82.3,
+      "score": 55.7,
+      "sector": "",
+      "signal": "强势突破+盘中冲高",
+      "rank": 5
+    },
+    {
+      "code": "000721",
+      "name": "西安饮食",
+      "price": 10.43,
+      "changePct": 10.02,
+      "amount": 16.0,
+      "turnover": 0,
+      "mcap": 59.9,
+      "score": 55.6,
+      "sector": "",
+      "signal": "强势突破+盘中冲高",
+      "rank": 6
+    },
+    {
+      "code": "002017",
+      "name": "东信和平",
+      "price": 18.46,
+      "changePct": 10.01,
+      "amount": 15.6,
+      "turnover": 0,
+      "mcap": 107.1,
+      "score": 55.6,
+      "sector": "",
+      "signal": "强势突破+盘中冲高",
+      "rank": 7
+    },
+    {
+      "code": "002031",
+      "name": "巨轮智能",
+      "price": 5.57,
+      "changePct": 10.08,
+      "amount": 13.5,
+      "turnover": 0,
+      "mcap": 122.5,
+      "score": 55.5,
+      "sector": "",
+      "signal": "强势突破+盘中冲高",
+      "rank": 8
+    }
+  ]
 }
